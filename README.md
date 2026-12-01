@@ -86,7 +86,7 @@ Checkpoints, loss history, and periodic predictions are also saved. NIfTI spacin
 
 For 2D mode, supply two **raw projection `.npy` arrays** in the geometry's view order. Use raw values rather than PNG previews or binary masks. For 3D mode, supply a binary 3D `.npy` volume.
 
-Update detector/voxel dimensions, spacings, and angles in your YAML/YML and pass it with `--dataconfig`. Ensure `network.bound` covers the voxel-center coordinates. `--data_dir` overrides the geometry's `GT` path in 3D mode; 2D mode ignores that field.
+Update detector/voxel dimensions, spacings, and angles in your YAML/YML and pass it with `--dataconfig`. Ensure `network.bound` covers the voxel-center coordinates. `--data_dir` overrides the geometry's `GT` path in 3D mode, 2D mode ignores that field.
 
 ## Citation
 
